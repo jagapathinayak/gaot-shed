@@ -6,8 +6,8 @@ Last updated: 18 Nov 2026. This is the single place that describes the current d
 
 | What | Where |
 |---|---|
-| 3D / VR model (live, open on phone, PC or Meta Quest 3S) | https://jagapathibanoth6-dotcom.github.io/gaot-shed/ |
-| GitHub repository | https://github.com/jagapathibanoth6-dotcom/gaot-shed |
+| 3D / VR model (live, open on phone, PC or Meta Quest 3S) | https://jagapathinayak.github.io/gaot-shed/ |
+| GitHub repository | https://github.com/jagapathinayak/gaot-shed |
 
 ## Site
 

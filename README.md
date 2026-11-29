@@ -2,7 +2,7 @@
 
 **For anyone (person or AI) picking this up:** read `docs/PROJECT.md` first. It is the current, final design. If anything in older versions disagrees, PROJECT.md and `index.html` (v37) win.
 
-**Open the 3D / VR model:** https://jagapathibanoth6-dotcom.github.io/gaot-shed/ (works on phone, PC and Meta Quest 3S; refresh to see changes)
+**Open the 3D / VR model:** https://jagapathinayak.github.io/gaot-shed/ (works on phone, PC and Meta Quest 3S; refresh to see changes)
 
 | Folder / file | What it is |
 |---|---|
