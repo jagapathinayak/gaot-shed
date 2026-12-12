@@ -16,7 +16,7 @@ Last updated: 18 Nov 2026. This is the single place that describes the current d
 - Land traced from the owner's Google Maps measurement: **13,790 m² = 3.41 acres** (owner calls it 3 acres). Edges: North 512 ft, East 240.37 ft, South 573.24 ft, West 330.44 ft. Perimeter 502 m.
 - Shed sits **10 ft from the west boundary**, near the north (road) side, inside about 15 guntas.
 - Rest of the land: planned oil palm (about 153 palms shown in the model). Grass for goats from leased land.
-- **Fish pond (v40):** 10 guntas (about 110 × 99 ft, 0.1 ha) at the middle of the south (back) edge, about 14 ft from the boundary, with earth bunds all round. Moved there from the middle of the land because that spot keeps the most palms. A pump house at the pond's north-west corner feeds the drip lines to the oil palms and a pipe to the shed's water tank (for roof sprinklers and cleaning; drinking water for goats and hens stays on the borewell). The borewell tops up the pond in summer. About 136 palms (17 fewer than with no pond).
+- **Fish pond (v41):** water area 10 guntas (99 × 110 ft at ground level) near the middle of the south (back) edge. Dug 4 ft below ground, with a 4 ft earth bank above ground all round (6 ft flat top, 1.5:1 slope inside, 2:1 outside, about 20 ft wide at the base), so 8 ft total and about 7 ft of water with 1 ft spare at the top: roughly 21 lakh litres. With the banks the pond uses about 19 guntas of land. Digging gives about 1,100 m³ of soil; the banks need about 880 m³ loose, leaving roughly 200 m³ for filling the yard or low spots. A pump house outside the north-west corner of the bank feeds the drip lines to the oil palms and a pipe to the shed's water tank (for roof sprinklers and cleaning; drinking water for goats and hens stays on the borewell). The borewell tops up the pond in summer. About 123 palms.
 - Weather notes: wind zone about 44 m/s; Cyclone Montha brought extreme rain (36.7 cm at Parvathagiri). Roof anchoring and pile pull-out resistance matter.
 
 ## Shed: overall
@@ -94,7 +94,7 @@ Last updated: 18 Nov 2026. This is the single place that describes the current d
 
 ## 3D / VR model: how it works
 
-- Single HTML file, Three.js r128 from cdnjs, WebXR for the Quest. `index.html` in this repo is the live version (v40).
+- Single HTML file, Three.js r128 from cdnjs, WebXR for the Quest. `index.html` in this repo is the live version (v41).
 - Units: metres inside, shown in feet. Height marks in feet everywhere.
 - Controls: drag to rotate, scroll/pinch to zoom; control panel starts collapsed; viewpoints; in VR, teleport with controllers.
 - Layer groups can be turned on/off: land, tank, dimensions, electrical, bracing, foundation, roof, frame, floor, ramp, under-sheet, poultry, environment, pens.
@@ -104,8 +104,8 @@ Last updated: 18 Nov 2026. This is the single place that describes the current d
 
 ## Version history (versions/ folder)
 
-- v00: original model from the old account. v01–v40: each change in order:
-  feet height marks → plastic floor sheet → levels raised then lowered → hen door moved → blue gutters removed → realistic animals → switchback ramp → 6 pens with 1.5 ft walkways → L-shaped end feeders → mesh types → taps and wide tubs → fans in roof → 7 ft goat clear → steel under-sheet supports → 3 light lines per level → 20,000 L tank + store room → tank to edge, batteries inside → yard fence and gate → full land from Google trace → shed 10 ft from west → tank to the south end (v36) → 5 roof tie-down pipes (v37) → waste conveyors on both sides to back pits (v38) → fish pond with pump house and drip lines (v39) → pond moved to the south edge, 136 palms (v40, current).
+- v00: original model from the old account. v01–v41: each change in order:
+  feet height marks → plastic floor sheet → levels raised then lowered → hen door moved → blue gutters removed → realistic animals → switchback ramp → 6 pens with 1.5 ft walkways → L-shaped end feeders → mesh types → taps and wide tubs → fans in roof → 7 ft goat clear → steel under-sheet supports → 3 light lines per level → 20,000 L tank + store room → tank to edge, batteries inside → yard fence and gate → full land from Google trace → shed 10 ft from west → tank to the south end (v36) → 5 roof tie-down pipes (v37) → waste conveyors on both sides to back pits (v38) → fish pond with pump house and drip lines (v39) → pond moved to the south edge, 136 palms (v40) → pond 4 ft dug + 4 ft bank, 123 palms (v41, current).
 
 ## Open checks before building
 
