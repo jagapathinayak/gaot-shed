@@ -51,6 +51,7 @@ Last updated: 18 Nov 2026. This is the single place that describes the current d
 - Dried paddy straw on the roof (owner's plan, not in estimate).
 - **Roof sprinklers** / drip line along the ridge, fed from the tank (in estimate).
 - **Roof tie-down pipes (v37):** 5 lines of ½ in GI pipe along the full 77 ft roof: one on the ridge, two on each slope (9 ft and 18 ft from the ridge), each sitting over a purlin. J-bolts every 3 ft go through the pipe and the sheet crest into the purlin, with GI + rubber washers and sealant. They clamp the sheets against wind uplift and stop the paddy straw sliding off.
+- **Waste conveyors (v38):** a 600 mm PP manure belt runs along each long side, at about 5.9 ft, just under the drip edge of the under-floor sheet. Goat droppings and urine roll off the sheet onto the belt, which carries them to the back (south) end and drops them through a chute into a brick manure pit at each back corner. Frame hangs on brackets from the edge columns. 1 HP geared motor per side, run on a timer (for example 10-15 minutes, twice a day).
 
 ## Water tank and store room
 
@@ -81,9 +82,10 @@ Last updated: 18 Nov 2026. This is the single place that describes the current d
 | 10 Yard fence, gate, access road | 1,81,170 |
 | 11 Engineer | 1,40,000 |
 | 12 Labour for yard works | 1,08,912 |
-| **Subtotal** | **47,86,677** |
-| Contingency 10% | 4,78,668 |
-| **Total** | **52,65,345** (about ₹1,404 per sq ft) |
+| 13 Waste conveyors | 2,44,604 |
+| **Subtotal** | **50,31,281** |
+| Contingency 10% | 5,03,128 |
+| **Total** | **55,34,409** (about ₹1,476 per sq ft) |
 
 - Excluded: solar and batteries, oil palm, fence on the rest of the land, fan-pad, straw cover, electricity connection and borewell permission fees, land filling (done).
 - Owner is the engineer: removing section 11 saves about ₹1.54 lakh with contingency.
@@ -91,7 +93,7 @@ Last updated: 18 Nov 2026. This is the single place that describes the current d
 
 ## 3D / VR model: how it works
 
-- Single HTML file, Three.js r128 from cdnjs, WebXR for the Quest. `index.html` in this repo is the live version (v37).
+- Single HTML file, Three.js r128 from cdnjs, WebXR for the Quest. `index.html` in this repo is the live version (v38).
 - Units: metres inside, shown in feet. Height marks in feet everywhere.
 - Controls: drag to rotate, scroll/pinch to zoom; control panel starts collapsed; viewpoints; in VR, teleport with controllers.
 - Layer groups can be turned on/off: land, tank, dimensions, electrical, bracing, foundation, roof, frame, floor, ramp, under-sheet, poultry, environment, pens.
@@ -101,8 +103,8 @@ Last updated: 18 Nov 2026. This is the single place that describes the current d
 
 ## Version history (versions/ folder)
 
-- v00: original model from the old account. v01–v37: each change in order:
-  feet height marks → plastic floor sheet → levels raised then lowered → hen door moved → blue gutters removed → realistic animals → switchback ramp → 6 pens with 1.5 ft walkways → L-shaped end feeders → mesh types → taps and wide tubs → fans in roof → 7 ft goat clear → steel under-sheet supports → 3 light lines per level → 20,000 L tank + store room → tank to edge, batteries inside → yard fence and gate → full land from Google trace → shed 10 ft from west → tank to the south end (v36) → 5 roof tie-down pipes (v37, current).
+- v00: original model from the old account. v01–v38: each change in order:
+  feet height marks → plastic floor sheet → levels raised then lowered → hen door moved → blue gutters removed → realistic animals → switchback ramp → 6 pens with 1.5 ft walkways → L-shaped end feeders → mesh types → taps and wide tubs → fans in roof → 7 ft goat clear → steel under-sheet supports → 3 light lines per level → 20,000 L tank + store room → tank to edge, batteries inside → yard fence and gate → full land from Google trace → shed 10 ft from west → tank to the south end (v36) → 5 roof tie-down pipes (v37) → waste conveyors on both sides to back pits (v38, current).
 
 ## Open checks before building
 

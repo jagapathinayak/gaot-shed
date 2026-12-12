@@ -1,5 +1,4 @@
-# Cost estimate - goat and poultry shed (Nov 2026)
-
+# Cost estimate - goat and poultry shed (updated Dec 2026)
 
 ## Summary
 
@@ -7,7 +6,7 @@
 |---|---:|
 | 1 Foundation & concrete | 6,44,890 |
 | 2 Steel frame | 13,87,748 |
-| 3 Roof and sheets | 1,97,615 |
+| 3 Roof and sheets | 2,25,048 |
 | 4 Goat floor and walls | 5,37,200 |
 | 5 Hen level | 1,39,835 |
 | 6 Fans and lights | 1,86,600 |
@@ -17,14 +16,15 @@
 | 10 Yard fence, gate, access road | 1,81,170 |
 | 11 Engineer | 1,40,000 |
 | 12 Labour for yard works | 1,08,912 |
-| **Subtotal** | **47,59,244** |
-| Contingency 10% | 4,75,924 |
-| **Total estimate** | **52,35,168** |
-| Cost per sq ft (3,750 sq ft) | 1,396 |
+| 13 Waste conveyors | 2,44,604 |
+| **Subtotal** | **50,31,281** |
+| Contingency 10% | 5,03,128 |
+| **Total estimate** | **55,34,409** |
+| Cost per sq ft (3,750 sq ft) | 1,476 |
 
 Not included: solar panels and batteries, oil palm plantation, fence on rest of land, fan-pad cooling and straw roof cover, electricity connection and borewell permission fees, land filling (done).
 
-Prices: Hyderabad dealer/retail rates Nov 2026; Warangal rural labour may be 5-10% cheaper. Rows marked 'assumed' need local quotes. Borewell assumes 300 ft.
+Prices: Hyderabad dealer/retail rates Nov-Dec 2026; Warangal rural labour may be 5-10% cheaper. Rows marked 'assumed' need local quotes. Borewell assumes 300 ft.
 
 ## Full bill of quantities
 
@@ -60,63 +60,75 @@ Prices: Hyderabad dealer/retail rates Nov 2026; Warangal rural labour may be 5-1
 | 28 | Ridge caps | 26 | no | 250 | 6,500 | 3 Roof and sheets | assumed |
 | 29 | Hook bolts with washers | 1,770 | no | 12 | 21,240 | 3 Roof and sheets | assumed |
 | 30 | Bitumen sealant for under-sheet laps | 1 | lot | 15,000 | 15,000 | 3 Roof and sheets | assumed |
-| 31 | Plastic slatted floor 2x2 ft, 70 mm | 3,750 | sq ft | 110 | 4,12,500 | 4 Goat floor and walls |  |
-| 32 | Wall sheet bands (2 ft top + 2 ft bottom) | 980 | sq ft | 60 | 58,800 | 4 Goat floor and walls | colour-coated sheet, assumed |
-| 33 | Welded mesh 1/2 inch for walls, aisle and gates | 1,300 | sq ft | 35 | 45,500 | 4 Goat floor and walls |  |
-| 34 | Water pipe 1 inch PVC + fittings | 200 | ft | 45 | 9,000 | 4 Goat floor and walls | assumed |
-| 35 | Taps (12) and 40 L wide tubs (12) | 12 | set | 950 | 11,400 | 4 Goat floor and walls | assumed |
-| 36 | Fly ash bricks (9 in wall, 3 ft 2 in high) | 7,700 | no | 6 | 46,200 | 5 Hen level |  |
-| 37 | Cement for wall footing, mortar, plaster | 51 | bag | 370 | 18,870 | 5 Hen level |  |
-| 38 | M-sand for wall footing, mortar, plaster | 12 | tonne | 1,250 | 15,000 | 5 Hen level |  |
-| 39 | 20 mm aggregate for wall footing | 7 | tonne | 1,420 | 9,940 | 5 Hen level |  |
-| 40 | Fine sand-filter mesh (walls + gables) | 1,415 | sq ft | 15 | 21,225 | 5 Hen level | assumed |
-| 41 | Hen door (steel frame + mesh) | 1 | no | 6,000 | 6,000 | 5 Hen level | assumed |
-| 42 | Nest boxes | 16 | no | 600 | 9,600 | 5 Hen level | assumed |
-| 43 | Feeders 12 + drinkers 8 + perches | 1 | lot | 13,000 | 13,000 | 5 Hen level | assumed |
-| 44 | BLDC ceiling fans 1200 mm (goat level) | 8 | no | 3,500 | 28,000 | 6 Fans and lights |  |
-| 45 | Wall fans 900 mm (hen level) | 8 | no | 10,500 | 84,000 | 6 Fans and lights | earlier dealer listing |
-| 46 | LED tube lights 4 ft 20 W (3 lines x 6 x 2 levels) | 36 | no | 350 | 12,600 | 6 Fans and lights | assumed |
-| 47 | PVC conduit 25 mm + bends, boxes | 800 | ft | 15 | 12,000 | 6 Fans and lights | assumed |
-| 48 | Copper wire 1.5 / 2.5 sq mm | 1 | lot | 25,000 | 25,000 | 6 Fans and lights | assumed |
-| 49 | Distribution board, MCBs, switches | 1 | lot | 15,000 | 15,000 | 6 Fans and lights | assumed |
-| 50 | Earthing (2 pits) | 2 | no | 5,000 | 10,000 | 6 Fans and lights | assumed |
-| 51 | Welder / fabricator | 125 | day | 1,000 | 1,25,000 | 7 Labour (daily wages) | assumed |
-| 52 | Mason (concrete, bricks, plaster) | 48 | day | 886 | 42,528 | 7 Labour (daily wages) |  |
-| 53 | Sheet and mesh fitter (skilled) | 40 | day | 886 | 35,440 | 7 Labour (daily wages) |  |
-| 54 | Bar bender | 18 | day | 864 | 15,552 | 7 Labour (daily wages) |  |
-| 55 | Carpenter (shuttering) | 15 | day | 910 | 13,650 | 7 Labour (daily wages) |  |
-| 56 | Painter | 24 | day | 733 | 17,592 | 7 Labour (daily wages) |  |
-| 57 | Electrician | 15 | day | 839 | 12,585 | 7 Labour (daily wages) |  |
-| 58 | Plumber | 5 | day | 839 | 4,195 | 7 Labour (daily wages) |  |
-| 59 | Helpers (all trades) | 649 | day | 618 | 4,01,082 | 7 Labour (daily wages) |  |
-| 60 | Hydra crane hire for trusses and beams | 3 | day | 6,000 | 18,000 | 7 Labour (daily wages) | assumed |
-| 61 | Water tanks 10,000 L (2 nos = 20,000 L) | 2 | no | 70,000 | 1,40,000 | 8 Water, borewell, sprinklers | assumed (about Rs 7 per litre) |
-| 62 | Borewell drilling 6.5 in, about 300 ft | 300 | ft | 100 | 30,000 | 8 Water, borewell, sprinklers | assumed; drillers charge Rs 70-350/ft |
-| 63 | PVC casing pipe 7 in (top 40 ft) | 40 | ft | 450 | 18,000 | 8 Water, borewell, sprinklers | Hyderabad driller rate |
-| 64 | Submersible pump 1.5 HP with cable, pipes, panel | 1 | set | 55,000 | 55,000 | 8 Water, borewell, sprinklers | assumed |
-| 65 | Borewell to tank line, 1.25 in HDPE | 250 | ft | 40 | 10,000 | 8 Water, borewell, sprinklers | assumed |
-| 66 | Roof sprinkler booster pump 0.5 HP | 1 | no | 7,500 | 7,500 | 8 Water, borewell, sprinklers | assumed |
-| 67 | Roof sprinkler pipe 40 mm along ridge + riser | 150 | ft | 70 | 10,500 | 8 Water, borewell, sprinklers | assumed |
-| 68 | Mist sprinkler nozzles | 40 | no | 60 | 2,400 | 8 Water, borewell, sprinklers | assumed |
-| 69 | Sprinkler timer, valves, fittings | 1 | lot | 7,000 | 7,000 | 8 Water, borewell, sprinklers | assumed |
-| 70 | Cement (stand pillars, footings, slabs, store walls) | 137 | bag | 370 | 50,690 | 9 Tank stand and store room | dealer/retail rate |
-| 71 | M-sand | 17 | tonne | 1,250 | 21,250 | 9 Tank stand and store room | dealer/retail rate |
-| 72 | 20 mm aggregate | 19 | tonne | 1,420 | 26,980 | 9 Tank stand and store room | dealer/retail rate |
-| 73 | TMT steel Fe500D | 1,540 | kg | 62 | 95,480 | 9 Tank stand and store room | dealer/retail rate |
-| 74 | Fly ash bricks for store walls | 3,600 | no | 6 | 21,600 | 9 Tank stand and store room | dealer/retail rate |
-| 75 | Shuttering (hire) | 1 | lot | 25,000 | 25,000 | 9 Tank stand and store room | assumed |
-| 76 | Store room steel door | 1 | no | 12,000 | 12,000 | 9 Tank stand and store room | assumed |
-| 77 | Ladder, top railing, battery-room vent (steel) | 250 | kg | 65 | 16,250 | 9 Tank stand and store room | dealer/retail rate |
-| 78 | Welded mesh 6 ft high for 510 ft of yard fence | 3,060 | sq ft | 22 | 67,320 | 10 Yard fence, gate, access road | dealer/retail rate |
-| 79 | Fence posts angle 50x50x5, 7 ft, in concrete, every 10 ft | 53 | no | 950 | 50,350 | 10 Yard fence, gate, access road | assumed |
-| 80 | Main gate 12 ft double leaf | 1 | no | 35,000 | 35,000 | 10 Yard fence, gate, access road | assumed |
-| 81 | Access road: murram 6 in thick, 134 x 12 ft | 23 | m3 | 900 | 20,700 | 10 Yard fence, gate, access road | assumed |
-| 82 | JCB / roller for access road | 6 | hour | 1,300 | 7,800 | 10 Yard fence, gate, access road | assumed |
-| 83 | Structural design check and drawings | 1 | lot | 40,000 | 40,000 | 11 Engineer | assumed |
-| 84 | Site engineer / supervisor | 4 | month | 25,000 | 1,00,000 | 11 Engineer | assumed |
-| 85 | Mason (tank stand, store room) | 25 | day | 886 | 22,150 | 12 Labour for yard works | dealer/retail rate |
-| 86 | Bar bender | 8 | day | 864 | 6,912 | 12 Labour for yard works | dealer/retail rate |
-| 87 | Carpenter (shuttering) | 10 | day | 910 | 9,100 | 12 Labour for yard works | dealer/retail rate |
-| 88 | Fence fitter (skilled) | 10 | day | 886 | 8,860 | 12 Labour for yard works | dealer/retail rate |
-| 89 | Plumber (borewell line, sprinklers) | 6 | day | 839 | 5,034 | 12 Labour for yard works | dealer/retail rate |
-| 90 | Helpers (yard works) | 92 | day | 618 | 56,856 | 12 Labour for yard works | dealer/retail rate |
+| 31 | Roof tie-down pipes 1/2 in GI medium, 5 lines x 77 ft (ridge + 2 each side) | 385 | ft | 55 | 21,175 | 3 Roof and sheets | assumed |
+| 32 | J-bolts with GI + rubber washers and sealant, every 3 ft through pipe and sheet crest into purlin | 130 | no | 25 | 3,250 | 3 Roof and sheets | assumed |
+| 33 | Fitter + helper for roof pipes (2 days each) | 2 | day | 1,504 | 3,008 | 3 Roof and sheets | fitter 886 + helper 618 per day |
+| 34 | Plastic slatted floor 2x2 ft, 70 mm | 3,750 | sq ft | 110 | 4,12,500 | 4 Goat floor and walls |  |
+| 35 | Wall sheet bands (2 ft top + 2 ft bottom) | 980 | sq ft | 60 | 58,800 | 4 Goat floor and walls | colour-coated sheet, assumed |
+| 36 | Welded mesh 1/2 inch for walls, aisle and gates | 1,300 | sq ft | 35 | 45,500 | 4 Goat floor and walls |  |
+| 37 | Water pipe 1 inch PVC + fittings | 200 | ft | 45 | 9,000 | 4 Goat floor and walls | assumed |
+| 38 | Taps (12) and 40 L wide tubs (12) | 12 | set | 950 | 11,400 | 4 Goat floor and walls | assumed |
+| 39 | Fly ash bricks (9 in wall, 3 ft 2 in high) | 7,700 | no | 6 | 46,200 | 5 Hen level |  |
+| 40 | Cement for wall footing, mortar, plaster | 51 | bag | 370 | 18,870 | 5 Hen level |  |
+| 41 | M-sand for wall footing, mortar, plaster | 12 | tonne | 1,250 | 15,000 | 5 Hen level |  |
+| 42 | 20 mm aggregate for wall footing | 7 | tonne | 1,420 | 9,940 | 5 Hen level |  |
+| 43 | Fine sand-filter mesh (walls + gables) | 1,415 | sq ft | 15 | 21,225 | 5 Hen level | assumed |
+| 44 | Hen door (steel frame + mesh) | 1 | no | 6,000 | 6,000 | 5 Hen level | assumed |
+| 45 | Nest boxes | 16 | no | 600 | 9,600 | 5 Hen level | assumed |
+| 46 | Feeders 12 + drinkers 8 + perches | 1 | lot | 13,000 | 13,000 | 5 Hen level | assumed |
+| 47 | BLDC ceiling fans 1200 mm (goat level) | 8 | no | 3,500 | 28,000 | 6 Fans and lights |  |
+| 48 | Wall fans 900 mm (hen level) | 8 | no | 10,500 | 84,000 | 6 Fans and lights | earlier dealer listing |
+| 49 | LED tube lights 4 ft 20 W (3 lines x 6 x 2 levels) | 36 | no | 350 | 12,600 | 6 Fans and lights | assumed |
+| 50 | PVC conduit 25 mm + bends, boxes | 800 | ft | 15 | 12,000 | 6 Fans and lights | assumed |
+| 51 | Copper wire 1.5 / 2.5 sq mm | 1 | lot | 25,000 | 25,000 | 6 Fans and lights | assumed |
+| 52 | Distribution board, MCBs, switches | 1 | lot | 15,000 | 15,000 | 6 Fans and lights | assumed |
+| 53 | Earthing (2 pits) | 2 | no | 5,000 | 10,000 | 6 Fans and lights | assumed |
+| 54 | Welder / fabricator | 125 | day | 1,000 | 1,25,000 | 7 Labour (daily wages) | assumed |
+| 55 | Mason (concrete, bricks, plaster) | 48 | day | 886 | 42,528 | 7 Labour (daily wages) |  |
+| 56 | Sheet and mesh fitter (skilled) | 40 | day | 886 | 35,440 | 7 Labour (daily wages) |  |
+| 57 | Bar bender | 18 | day | 864 | 15,552 | 7 Labour (daily wages) |  |
+| 58 | Carpenter (shuttering) | 15 | day | 910 | 13,650 | 7 Labour (daily wages) |  |
+| 59 | Painter | 24 | day | 733 | 17,592 | 7 Labour (daily wages) |  |
+| 60 | Electrician | 15 | day | 839 | 12,585 | 7 Labour (daily wages) |  |
+| 61 | Plumber | 5 | day | 839 | 4,195 | 7 Labour (daily wages) |  |
+| 62 | Helpers (all trades) | 649 | day | 618 | 4,01,082 | 7 Labour (daily wages) |  |
+| 63 | Hydra crane hire for trusses and beams | 3 | day | 6,000 | 18,000 | 7 Labour (daily wages) | assumed |
+| 64 | Water tanks 10,000 L (2 nos = 20,000 L) | 2 | no | 70,000 | 1,40,000 | 8 Water, borewell, sprinklers | assumed (about Rs 7 per litre) |
+| 65 | Borewell drilling 6.5 in, about 300 ft | 300 | ft | 100 | 30,000 | 8 Water, borewell, sprinklers | assumed; drillers charge Rs 70-350/ft |
+| 66 | PVC casing pipe 7 in (top 40 ft) | 40 | ft | 450 | 18,000 | 8 Water, borewell, sprinklers | Hyderabad driller rate |
+| 67 | Submersible pump 1.5 HP with cable, pipes, panel | 1 | set | 55,000 | 55,000 | 8 Water, borewell, sprinklers | assumed |
+| 68 | Borewell to tank line, 1.25 in HDPE | 250 | ft | 40 | 10,000 | 8 Water, borewell, sprinklers | assumed |
+| 69 | Roof sprinkler booster pump 0.5 HP | 1 | no | 7,500 | 7,500 | 8 Water, borewell, sprinklers | assumed |
+| 70 | Roof sprinkler pipe 40 mm along ridge + riser | 150 | ft | 70 | 10,500 | 8 Water, borewell, sprinklers | assumed |
+| 71 | Mist sprinkler nozzles | 40 | no | 60 | 2,400 | 8 Water, borewell, sprinklers | assumed |
+| 72 | Sprinkler timer, valves, fittings | 1 | lot | 7,000 | 7,000 | 8 Water, borewell, sprinklers | assumed |
+| 73 | Cement (stand pillars, footings, slabs, store walls) | 137 | bag | 370 | 50,690 | 9 Tank stand and store room | dealer/retail rate |
+| 74 | M-sand | 17 | tonne | 1,250 | 21,250 | 9 Tank stand and store room | dealer/retail rate |
+| 75 | 20 mm aggregate | 19 | tonne | 1,420 | 26,980 | 9 Tank stand and store room | dealer/retail rate |
+| 76 | TMT steel Fe500D | 1,540 | kg | 62 | 95,480 | 9 Tank stand and store room | dealer/retail rate |
+| 77 | Fly ash bricks for store walls | 3,600 | no | 6 | 21,600 | 9 Tank stand and store room | dealer/retail rate |
+| 78 | Shuttering (hire) | 1 | lot | 25,000 | 25,000 | 9 Tank stand and store room | assumed |
+| 79 | Store room steel door | 1 | no | 12,000 | 12,000 | 9 Tank stand and store room | assumed |
+| 80 | Ladder, top railing, battery-room vent (steel) | 250 | kg | 65 | 16,250 | 9 Tank stand and store room | dealer/retail rate |
+| 81 | Welded mesh 6 ft high for 510 ft of yard fence | 3,060 | sq ft | 22 | 67,320 | 10 Yard fence, gate, access road | dealer/retail rate |
+| 82 | Fence posts angle 50x50x5, 7 ft, in concrete, every 10 ft | 53 | no | 950 | 50,350 | 10 Yard fence, gate, access road | assumed |
+| 83 | Main gate 12 ft double leaf | 1 | no | 35,000 | 35,000 | 10 Yard fence, gate, access road | assumed |
+| 84 | Access road: murram 6 in thick, 134 x 12 ft | 23 | m3 | 900 | 20,700 | 10 Yard fence, gate, access road | assumed |
+| 85 | JCB / roller for access road | 6 | hour | 1,300 | 7,800 | 10 Yard fence, gate, access road | assumed |
+| 86 | Structural design check and drawings | 1 | lot | 40,000 | 40,000 | 11 Engineer | assumed |
+| 87 | Site engineer / supervisor | 4 | month | 25,000 | 1,00,000 | 11 Engineer | assumed |
+| 88 | Mason (tank stand, store room) | 25 | day | 886 | 22,150 | 12 Labour for yard works | dealer/retail rate |
+| 89 | Bar bender | 8 | day | 864 | 6,912 | 12 Labour for yard works | dealer/retail rate |
+| 90 | Carpenter (shuttering) | 10 | day | 910 | 9,100 | 12 Labour for yard works | dealer/retail rate |
+| 91 | Fence fitter (skilled) | 10 | day | 886 | 8,860 | 12 Labour for yard works | dealer/retail rate |
+| 92 | Plumber (borewell line, sprinklers) | 6 | day | 839 | 5,034 | 12 Labour for yard works | dealer/retail rate |
+| 93 | Helpers (yard works) | 92 | day | 618 | 56,856 | 12 Labour for yard works | dealer/retail rate |
+| 94 | PP manure belt 1.2 mm, 600 mm wide (2 loops x about 49 m) | 100 | m | 300 | 30,000 | 13 Waste conveyors | dealer listings Rs 145-550/m |
+| 95 | Conveyor frame, belt pan and brackets from edge columns (both sides) | 600 | kg | 65 | 39,000 | 13 Waste conveyors | dealer/retail rate |
+| 96 | Idler rollers every 3 ft | 54 | no | 600 | 32,400 | 13 Waste conveyors | assumed |
+| 97 | Drive and tail drums with bearings | 4 | no | 6,000 | 24,000 | 13 Waste conveyors | assumed |
+| 98 | Geared motor 1 HP with starter and timer | 2 | no | 28,000 | 56,000 | 13 Waste conveyors | assumed |
+| 99 | Belt scraper blade and drop chute at back end | 2 | no | 4,000 | 8,000 | 13 Waste conveyors | assumed |
+| 100 | Manure pits at back corners, brick + plaster, 5 x 3.5 ft | 2 | no | 15,000 | 30,000 | 13 Waste conveyors | assumed |
+| 101 | Welder / fabricator for conveyors | 10 | day | 1,000 | 10,000 | 13 Waste conveyors | assumed |
+| 102 | Fitter + helpers for conveyors (6 fitter, 16 helper days) | 1 | lot | 15,204 | 15,204 | 13 Waste conveyors | fitter 886, helper 618 per day |

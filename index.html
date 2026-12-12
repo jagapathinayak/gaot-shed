@@ -66,7 +66,16 @@ function corr(len,wid,mat){const g=new THREE.PlaneGeometry(len,wid,Math.round(le
 function slope(len,y0,z0,y1,z1,mat,grp){const dy=y1-y0,dz=z1-z0,m=corr(len,Math.hypot(dy,dz),mat);m.position.set(0,(y0+y1)/2,(z0+z1)/2);m.rotation.x=Math.atan2(dz,dy);grp.add(m);}
 const under=std(0x8d8b84,0.9,{side:THREE.DoubleSide}),roofM=std(0xb9b7ae,0.9,{side:THREE.DoubleSide});
 slope(75.6,FL-5,-26,FL-1,0,under,gUnder);slope(75.6,FL-5,26,FL-1,0,under,gUnder);
-[-1,1].forEach(k=>{if(k>0){box(5,1.2,3.4,40.5,0.5,k*26.4,std(0x5c4631,1),gUnder);box(5.4,0.3,3.8,40.5,1.15,k*26.4,conc,gUnder);}});
+[-1,1].forEach(k=>{box(5,1.2,3.4,41.5,0.5,k*26.1,std(0x5c4631,1),gUnder);box(5.4,0.3,3.8,41.5,1.15,k*26.1,conc,gUnder);
+{const z=k*26.1,yb=5.9,belt=std(0x2f5d3a,0.8),rl=std(0x6b6f72,0.45,{metalness:0.5}),mot=std(0x1f4f8f,0.5);
+box(79,0.06,1.3,1,yb,z,belt,gUnder);
+[-0.7,0.7].forEach(d=>box(79,0.35,0.08,1,yb+0.05,z+d,rl,gUnder));
+box(79,0.12,1.4,1,yb-0.35,z,rl,gUnder);
+[-38.5,40.5].forEach(x=>{const d=new THREE.Mesh(new THREE.CylinderGeometry(0.3,0.3,1.3,12),rl);d.rotation.x=Math.PI/2;d.position.set(x,yb-0.15,z);gUnder.add(d);});
+for(let x=-36;x<=39;x+=3){const r=new THREE.Mesh(new THREE.CylinderGeometry(0.12,0.12,1.3,8),rl);r.rotation.x=Math.PI/2;r.position.set(x,yb-0.2,z);gUnder.add(r);}
+for(let i=0;i<7;i++){const x=-37.5+i*12.5;beam([x,yb-0.4,k*25],[x,yb-0.4,z+k*0.7],0.18,rl,gUnder);beam([x,yb-1.6,k*25],[x,yb-0.4,z+k*0.6],0.14,rl,gUnder);}
+box(1.4,1,1,40.5,yb-0.3,z+k*1.2,mot,gUnder);
+beam([41,yb-0.3,z],[41.5,1.4,z],0.9,rl,gUnder);}});
 slope(77,18.1+o,-27,23.6+o,0,roofM,gRoof);slope(77,18.1+o,27,23.6+o,0,roofM,gRoof);
 box(77,0.25,1.5,0,23.75+o,0,std(0x9b998f,0.9),gRoof);
 for(let i=0;i<7;i++){const x=-37.5+i*12.5;beam([x,17.9+o,-26.5],[x,23.4+o,0],0.35,wood,gRoof);beam([x,23.4+o,0],[x,17.9+o,26.5],0.35,wood,gRoof);beam([x,17.8+o,-25],[x,17.8+o,25],0.3,wood,gRoof);}
@@ -243,7 +252,7 @@ box(12,0.3,12,TX,0.15,TZ,conc,gTank);box(13.25,0.6,13.25,TX,9.3,TZ,conc,gTank);
 box(0.75,9,10.75,TX+6,4.5,TZ,brk,gTank);[-6,6].forEach(d=>box(10.75,9,0.75,TX,4.5,TZ+d,brk,gTank));
 [-1,1].forEach(k=>box(0.75,9,3.375,TX-6,4.5,TZ+k*3.6875,brk,gTank));box(0.75,2,4,TX-6,8,TZ,brk,gTank);box(0.15,7,3.8,TX-6.45,3.5,TZ,std(0x6b4f3a,0.7),gTank);
 lab('Store room + batteries',TX-7.8,8.4,TZ,3.6);
-lab('½ in GI pipe tie-downs, 5 lines',0,25.6+o,-9,4);lab('Water tank 20,000 L',TX,TH+11.5,TZ,5);lab('Tank base '+fmt(TH),TX+8,TH-1,TZ,3.4);
+lab('½ in GI pipe tie-downs, 5 lines',0,25.6+o,-9,4);[-1,1].forEach(k=>lab('Waste conveyor to back pit',0,7.3,k*27.7,4));lab('Water tank 20,000 L',TX,TH+11.5,TZ,5);lab('Tank base '+fmt(TH),TX+8,TH-1,TZ,3.4);
 
 const FX0=-87.5,FX1=47.5,FZ0=-55,FZ1=35,FH=6,GZ=-5,GW=12;
 function fenceRun(a,b){const dx=b[0]-a[0],dz=b[1]-a[1],L=Math.hypot(dx,dz),mx=(a[0]+b[0])/2,mz=(a[1]+b[1])/2;wire(L,FH,mx,FH/2,mz,Math.atan2(-dz,dx),gEnv);beam([a[0],FH,a[1]],[b[0],FH,b[1]],0.1,rail,gEnv);beam([a[0],0.3,a[1]],[b[0],0.3,b[1]],0.1,rail,gEnv);const n=Math.max(1,Math.ceil(L/10));for(let i=0;i<=n;i++){const t=i/n;box(0.3,FH+0.5,0.3,a[0]+dx*t,(FH+0.5)/2,a[1]+dz*t,rail,gEnv);}}
@@ -289,7 +298,7 @@ const mm=new THREE.Mesh(geo,b.mat);mm.castShadow=true;mm.receiveShadow=true;g.ad
 [gEnv,gFound,gFrame,gFloor,gUnder,gRoof,gPoultry,gRamp,gBrace,gElec,gDim,gTank,gLand].forEach(mergeGroup);
 const G={land:gLand,tank:gTank,dim:gDim,elec:gElec,brace:gBrace,found:gFound,roof:gRoof,frame:gFrame,floor:gFloor,ramp:gRamp,under:gUnder,poultry:gPoultry,env:gEnv,p0:gP[0],p1:gP[1],p2:gP[2],p3:gP[3],p4:gP[4],p5:gP[5]};
 const S={land:1,tank:1,dim:1,elec:1,brace:1,found:1,roof:1,frame:1,floor:1,ramp:1,under:1,poultry:1,env:1,p0:1,p1:1,p2:1,p3:1,p4:1,p5:1};
-const LB={land:'Land, roads and oil palm',tank:'Water tank 20,000 L',dim:'Height marks and people',elec:'DC fans, lights and wiring',brace:'Cross bracing and supports',found:'Foundation and ground beams',roof:'Roof and frame',frame:'Pillars and beams',floor:'Goat floor and walls',ramp:'Ramp',under:'Sheets and gutters',poultry:'Poultry pen',env:'Ground and trees',p0:'Pen 1 goats',p1:'Pen 2 goats',p2:'Pen 3 goats',p3:'Pen 4 goats',p4:'Pen 5 goats',p5:'Pen 6 goats'};
+const LB={land:'Land, roads and oil palm',tank:'Water tank 20,000 L',dim:'Height marks and people',elec:'DC fans, lights and wiring',brace:'Cross bracing and supports',found:'Foundation and ground beams',roof:'Roof and frame',frame:'Pillars and beams',floor:'Goat floor and walls',ramp:'Ramp',under:'Sheets and waste conveyors',poultry:'Poultry pen',env:'Ground and trees',p0:'Pen 1 goats',p1:'Pen 2 goats',p2:'Pen 3 goats',p3:'Pen 4 goats',p4:'Pen 5 goats',p5:'Pen 6 goats'};
 const ui=document.getElementById('ui'),chips={};
 function sect(title){const h=document.createElement('h3');h.textContent=title;ui.appendChild(h);const g=document.createElement('div');g.className='g';ui.appendChild(g);return g;}
 function act(g,label,fn){const b=document.createElement('button');b.textContent=label;b.onclick=fn;g.appendChild(b);return b;}

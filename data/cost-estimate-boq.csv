@@ -29,6 +29,9 @@ Fibre cement sheets 10 ft - under goat floor,138,sheet,525,72450,3 Roof and shee
 Ridge caps,26,no,250,6500,3 Roof and sheets,assumed
 Hook bolts with washers,1770,no,12,21240,3 Roof and sheets,assumed
 Bitumen sealant for under-sheet laps,1,lot,15000,15000,3 Roof and sheets,assumed
+"Roof tie-down pipes 1/2 in GI medium, 5 lines x 77 ft (ridge + 2 each side)",385,ft,55,21175,3 Roof and sheets,assumed
+"J-bolts with GI + rubber washers and sealant, every 3 ft through pipe and sheet crest into purlin",130,no,25,3250,3 Roof and sheets,assumed
+Fitter + helper for roof pipes (2 days each),2,day,1504,3008,3 Roof and sheets,fitter 886 + helper 618 per day
 "Plastic slatted floor 2x2 ft, 70 mm",3750,sq ft,110,412500,4 Goat floor and walls,
 Wall sheet bands (2 ft top + 2 ft bottom),980,sq ft,60,58800,4 Goat floor and walls,"colour-coated sheet, assumed"
 "Welded mesh 1/2 inch for walls, aisle and gates",1300,sq ft,35,45500,4 Goat floor and walls,
@@ -89,4 +92,13 @@ Carpenter (shuttering),10,day,910,9100,12 Labour for yard works,dealer/retail ra
 Fence fitter (skilled),10,day,886,8860,12 Labour for yard works,dealer/retail rate
 "Plumber (borewell line, sprinklers)",6,day,839,5034,12 Labour for yard works,dealer/retail rate
 Helpers (yard works),92,day,618,56856,12 Labour for yard works,dealer/retail rate
-Total before contingency,,,,4759244,,
+"PP manure belt 1.2 mm, 600 mm wide (2 loops x about 49 m)",100,m,300,30000,13 Waste conveyors,dealer listings Rs 145-550/m
+"Conveyor frame, belt pan and brackets from edge columns (both sides)",600,kg,65,39000,13 Waste conveyors,dealer/retail rate
+Idler rollers every 3 ft,54,no,600,32400,13 Waste conveyors,assumed
+Drive and tail drums with bearings,4,no,6000,24000,13 Waste conveyors,assumed
+Geared motor 1 HP with starter and timer,2,no,28000,56000,13 Waste conveyors,assumed
+Belt scraper blade and drop chute at back end,2,no,4000,8000,13 Waste conveyors,assumed
+"Manure pits at back corners, brick + plaster, 5 x 3.5 ft",2,no,15000,30000,13 Waste conveyors,assumed
+Welder / fabricator for conveyors,10,day,1000,10000,13 Waste conveyors,assumed
+"Fitter + helpers for conveyors (6 fitter, 16 helper days)",1,lot,15204,15204,13 Waste conveyors,"fitter 886, helper 618 per day"
+Total before contingency,,,,5031281,,
