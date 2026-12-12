@@ -16,6 +16,7 @@ Last updated: 18 Nov 2026. This is the single place that describes the current d
 - Land traced from the owner's Google Maps measurement: **13,790 m² = 3.41 acres** (owner calls it 3 acres). Edges: North 512 ft, East 240.37 ft, South 573.24 ft, West 330.44 ft. Perimeter 502 m.
 - Shed sits **10 ft from the west boundary**, near the north (road) side, inside about 15 guntas.
 - Rest of the land: planned oil palm (about 153 palms shown in the model). Grass for goats from leased land.
+- **Fish pond (v39):** 10 guntas (about 110 × 99 ft, 0.1 ha) in the middle of the land, with earth bunds all round. A pump house at the pond's north-west corner feeds the drip lines to the oil palms and a pipe to the shed's water tank (for roof sprinklers and cleaning; drinking water for goats and hens stays on the borewell). The borewell tops up the pond in summer. 27 palms moved out of the pond area, so about 126 palms now.
 - Weather notes: wind zone about 44 m/s; Cyclone Montha brought extreme rain (36.7 cm at Parvathagiri). Roof anchoring and pile pull-out resistance matter.
 
 ## Shed: overall
@@ -93,7 +94,7 @@ Last updated: 18 Nov 2026. This is the single place that describes the current d
 
 ## 3D / VR model: how it works
 
-- Single HTML file, Three.js r128 from cdnjs, WebXR for the Quest. `index.html` in this repo is the live version (v38).
+- Single HTML file, Three.js r128 from cdnjs, WebXR for the Quest. `index.html` in this repo is the live version (v39).
 - Units: metres inside, shown in feet. Height marks in feet everywhere.
 - Controls: drag to rotate, scroll/pinch to zoom; control panel starts collapsed; viewpoints; in VR, teleport with controllers.
 - Layer groups can be turned on/off: land, tank, dimensions, electrical, bracing, foundation, roof, frame, floor, ramp, under-sheet, poultry, environment, pens.
@@ -103,8 +104,8 @@ Last updated: 18 Nov 2026. This is the single place that describes the current d
 
 ## Version history (versions/ folder)
 
-- v00: original model from the old account. v01–v38: each change in order:
-  feet height marks → plastic floor sheet → levels raised then lowered → hen door moved → blue gutters removed → realistic animals → switchback ramp → 6 pens with 1.5 ft walkways → L-shaped end feeders → mesh types → taps and wide tubs → fans in roof → 7 ft goat clear → steel under-sheet supports → 3 light lines per level → 20,000 L tank + store room → tank to edge, batteries inside → yard fence and gate → full land from Google trace → shed 10 ft from west → tank to the south end (v36) → 5 roof tie-down pipes (v37) → waste conveyors on both sides to back pits (v38, current).
+- v00: original model from the old account. v01–v39: each change in order:
+  feet height marks → plastic floor sheet → levels raised then lowered → hen door moved → blue gutters removed → realistic animals → switchback ramp → 6 pens with 1.5 ft walkways → L-shaped end feeders → mesh types → taps and wide tubs → fans in roof → 7 ft goat clear → steel under-sheet supports → 3 light lines per level → 20,000 L tank + store room → tank to edge, batteries inside → yard fence and gate → full land from Google trace → shed 10 ft from west → tank to the south end (v36) → 5 roof tie-down pipes (v37) → waste conveyors on both sides to back pits (v38) → fish pond with pump house and drip lines (v39, current).
 
 ## Open checks before building
 
